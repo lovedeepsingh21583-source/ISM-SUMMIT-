@@ -1,0 +1,45 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}ISM Summit Registration{% endblock %}
+
+{% block body %}
+<div class="row justify-content-center">
+    <div class="col-md-8">
+        <div class="card shadow">
+            <div class="card-header text-white" style="background-color: #003366;">
+                <h2 class="mb-0 text-center">ISM Data Science Institute</h2>
+                <p class="text-center mb-0">Summit Registration</p>
+            </div>
+            <div class="card-body p-4">
+                {{ form_start(form) }}
+                <div class="row">
+                    <div class="col-md-6 mb-3">
+                        {{ form_label(form.firstName) }}
+                        {{ form_widget(form.firstName) }}
+                    </div>
+                    <div class="col-md-6 mb-3">
+                        {{ form_label(form.lastName) }}
+                        {{ form_widget(form.lastName) }}
+                    </div>
+                </div>
+                <div class="mb-3">
+                    {{ form_label(form.email) }}
+                    {{ form_widget(form.email) }}
+                </div>
+                <div class="mb-3">
+                    {{ form_label(form.phone) }}
+                    {{ form_widget(form.phone) }}
+                </div>
+                <div class="mb-3">
+                    {{ form_label(form.mealPreference) }}
+                    {{ form_widget(form.mealPreference) }}
+                </div>
+                <div class="text-center">
+                    {{ form_widget(form.submit) }}
+                </div>
+                {{ form_end(form) }}
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

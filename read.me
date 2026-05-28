@@ -1,0 +1,86 @@
+# ISM Summit Registration Application
+
+## About the Project
+This web application handles guest registration for the ISM Data Science Institute Summit Roadshow. The event takes place at ISM campuses in Hamburg, Dortmund, and Munich on different dates.
+
+## Technologies Used
+- **Symfony 7.4** - PHP Web Framework
+- **MySQL** - Database
+- **Doctrine ORM** - Database management
+- **Twig** - Template engine
+- **Bootstrap 5** - Frontend styling
+- **jQuery** - JavaScript library
+- **dompdf** - PDF generation
+- **endroid/qr-code** - QR Code generation
+
+## Features
+- Guest registration form with capacity management
+- PDF ticket generation with QR code (Option C)
+- Admin panel with CRUD operations
+- Sortable registration list
+- ISM branding and design
+
+## Installation
+
+### Requirements
+- PHP 8.2+
+- MySQL 8.x
+- Composer
+- Symfony CLI
+- XAMPP (recommended)
+
+### Steps
+1. Clone the repository:
+```bash
+git clone https://github.com/yourusername/ism-summit.git
+cd ism-summit
+```
+
+2. Install dependencies:
+```bash
+composer install
+```
+
+3. Configure database in `.env`:
+
+
+
+
+
+
+4. Create database:
+```bash
+php bin/console doctrine:database:create
+php bin/console doctrine:schema:update --force
+```
+
+5. Start the server:
+```bash
+symfony server:start
+```
+
+6. Open browser: `http://127.0.0.1:8000`
+
+## Data Model
+- **Guest** - Stores registration data (name, email, phone, meal preference, ticket number)
+- **Summit** - Stores event data (city, location, date, capacity)
+
+## Problems & Solutions
+| Problem | Solution |
+|---|---|
+| PHP not in PATH | Added `C:\php` to System Environment Variables |
+| Git wrong architecture | Reinstalled x64 version |
+| ZIP extension missing | Switched to XAMPP PHP |
+| Memory limit too low | Set `memory_limit=-1` in php.ini |
+| Database connection error | Fixed DATABASE_URL in .env file |
+
+## Individual Option
+**Option C** — PDF Ticket with QR Code
+- Generates PDF ticket after successful registration
+- Includes unique ticket number and QR code
+- Admin can download PDF attendance lists
+
+## Author
+Lovedeep Singh
+ISM International School of Management
+Hamburg, 2026
